@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Fish App</string>
+    <string name="tituloMenuDrawer">Menu y enlaces</string>
+<!--añadir a estos strings las opciones del when (route) de myapp (parte inferior)-->
+    <string name="tituloInicio">Inicio</string>
+
+    <string name="tituloCapturas">Capturas</string>
+    <string name="tituloNuevaCaptura">Nueva captura</string>
+    <string name="tituloEditaCaptura">Editar captura</string>
+
+    <string name="tituloBlancos">Blancos</string>
+    <string name="tituloGaleria">Galería</string>
+
+    <string name="tituloEspecies">Especies</string>
+    <string name="tituloNuevaEspecie">Nueva Especie</string>
+    <string name="tituloEditaEspecie">Editar Especie</string>
+
+    <string name="tituloSitios">Sitios</string>
+    <string name="tituloNuevoSitio">Nuevo Sitio</string>
+    <string name="tituloEditaSitio">Editar Sitio</string>
+
+    <string name="tituloFallidos">Dias fallidos</string>
+    <string name="tituloNuevoDiaFallido">Nuevo dia fallido</string>
+    <string name="tituloEditaDiaFallido">Editar dia fallido</string>
+</resources>
+<!--
+ titulo = when (route) {
+                "inicio" -> context.getString(R.string.tituloInicio)
+                "especies" -> context.getString(R.string.tituloEspecies)
+                "nueva_especie" -> context.getString(R.string.tituloNuevaEspecie)
+                "edita_especies" -> context.getString(R.string.tituloEditaEspecie)
+                "sitios" -> context.getString(R.string.tituloSitios)
+                "edita_sitio" -> context.getString(R.string.tituloEditaSitio)
+                "nuevo_sitio" -> context.getString(R.string.tituloNuevoSitio)
+                "diafallido" -> context.getString(R.string.tituloFallidos)
+                "nuevo_dia_fallido" -> context.getString(R.string.tituloNuevoDiaFallido)
+                "edita_dia_fallido" -> context.getString(R.string.tituloEditaDiaFallido)
+                "capturas" -> context.getString(R.string.tituloCapturas)
+                "nueva_captura" -> context.getString(R.string.tituloNuevaCaptura)
+                "edita_captura" -> context.getString(R.string.tituloEditaCaptura)
+
+                else -> "Pantalla sin titulo"
+            }-->
